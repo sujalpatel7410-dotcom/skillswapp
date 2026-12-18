@@ -358,7 +358,9 @@ class AuthService {
         const users = typeof window !== 'undefined' ? JSON.parse(localStorage.getItem('skillswap_users') || '[]') : [];
         if (users.length > 0) {
           mockUser = users[0];
-        } else {
+        }
+
+        if (!mockUser) {
           // Construct a brand new mock user so the UI has someone to log into
           mockUser = {
             id: `usr-google-${Date.now()}`,

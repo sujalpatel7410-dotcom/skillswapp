@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
 @variant dark (&:where(.dark, [data-theme="dark"], .dark *, [data-theme="dark"] *));
@@ -5,8 +6,6 @@
 /* ==========================================================================
    PREMIUM THEME: Midnight & Cosmic Violet
    ========================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
-
 :root {
   /* Dynamic Light Mode */
   --color-bg: #F8FAFC;
